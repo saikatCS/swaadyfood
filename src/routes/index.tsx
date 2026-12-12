@@ -16,6 +16,9 @@ import { Faq } from "@/components/sections/Faq";
 import { Contact } from "@/components/sections/Contact";
 import { BRAND, FAQS } from "@/lib/site";
 
+export const PLAY_STORE_URL =
+  "https://play.google.com/store/apps/details?id=com.swaady.app";
+
 const TITLE = "Swaady — Food Delivery App in Ambassa, Dhalai District, Tripura";
 const DESCRIPTION =
   "Swaady is the food delivery app for Ambassa, Dhalai District, Tripura. Order hot, fresh meals from Joy Guru Hotel and Restaurant with live order tracking and secure payments.";

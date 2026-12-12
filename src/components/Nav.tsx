@@ -63,7 +63,9 @@ export function Nav() {
 
         <div className="flex items-center gap-2">
           <a
-            href="/#download"
+            href="https://play.google.com/store/apps/details?id=com.swaady.app"
+            target="_blank"
+            rel="noopener noreferrer"
             className="hidden rounded-full bg-gradient-brand px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-shadow hover:shadow-glow sm:inline-flex"
           >
             Download App
@@ -100,7 +102,9 @@ export function Nav() {
             ))}
             <li>
               <a
-                href="/#download"
+                href="https://play.google.com/store/apps/details?id=com.swaady.app"
+                target="_blank"
+                rel="noopener noreferrer"
                 onClick={() => setOpen(false)}
                 className="mt-1 block rounded-xl bg-gradient-brand px-3 py-2.5 text-center text-sm font-semibold text-primary-foreground"
               >

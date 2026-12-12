@@ -3,9 +3,9 @@ import { Reveal } from "@/components/Reveal";
 import bannerImage from "@/assets/banner.png";
 
 export const PLAY_STORE_URL =
-  "https://play.google.com/store/search?q=Swaady%20food%20delivery&c=apps";
+  "https://play.google.com/store/apps/details?id=com.swaady.app";
 
-export const APP_STORE_URL = "https://apps.apple.com";
+export const APP_STORE_URL = "https://play.google.com/store/apps/details?id=com.swaady.app";
 
 export function DownloadCTA() {
   return (
